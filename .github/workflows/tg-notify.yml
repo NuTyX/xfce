@@ -11,5 +11,5 @@ jobs:
           to: ${{ secrets.TELEGRAM_ID }}
           token: ${{ secrets.TELEGRAM_TOKEN }}
           message:  |
-             xfce on ${{ github.ref_name }}: ${{ github.event.head_commit.message }}.
+             xfce: ${{ github.event.head_commit.message }}.
       
