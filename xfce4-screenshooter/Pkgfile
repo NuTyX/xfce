@@ -3,15 +3,15 @@ url="http://goodies.xfce.org/projects/applications/xfce4-screenshooter"
 
 license="GPL2"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Tyrry,Greg,Spiky,Fabienwang"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tyrry,Greg,Fabienwang,Tnut"
 
 makedepends=(libxfce4util libxfce4ui xfce4-panel libsoup3 p11-kit)
 
 set=(xfce4-extra)
 
 name=xfce4-screenshooter
-version=1.11.3
+version=1.11.4
 
 source=(https://archive.xfce.org/src/apps/$name/1.11/$name-$version.tar.xz)
 
