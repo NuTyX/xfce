@@ -7,13 +7,13 @@ contributors="Rems,Daniel,Tnut"
 set=(lightdm)
 
 name=lightdm
-version=1.32.0
+version=1.33.1
 release=7
 
 scriptsversion=20260315
 PKGMK_GROUPS=(man devel doc)
 
-makedepends=(gtk3 libgcrypt pam pcre2 gobject-introspection xorg-libxklavier vala)
+makedepends=(gtk3 libgcrypt pam pcre2 gobject-introspection xorg-libxklavier vala yelp-tools)
 run=(xorg-xinit)
 
 source=(https://sourceforge.net/projects/nutyx/files/sources/nutyx-scripts/nutyx-scripts-$scriptsversion.tar.xz
@@ -29,6 +29,10 @@ if ! (getent passwd $SN > /dev/null); then
    useradd -c "Lightdm Daemon" -d /var/lib/$SN \
    -u $IDN -g $SN -s /bin/false $SN
 fi
+
+cd $name-$version
+NOCONFIGURE=1 ./autogen.sh
+
 }
 build() {
  
